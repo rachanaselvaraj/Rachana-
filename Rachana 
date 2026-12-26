@@ -20,4 +20,4 @@ elif average >= 75:
 elif average >= 50:
     print("Grade: C")
 else:
-    print("Grade: Fail")
+    print("Grade: Fail"
