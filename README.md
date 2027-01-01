@@ -1,21 +1,48 @@
-Student Marks Calculator
 
-Project Description
+My Portfolio – Rachana
 
-This Python program calculates student total marks, average marks, and grade.
+About Me
 
-Features
+I am a student interested in learning Python and programming. I enjoy learning new technologies and building projects.
 
-- Enter student name
-- Enter marks for 5 subjects
-- Calculate total marks
-- Calculate average marks
-- Display grade (A, B, C, or Fail)
+My Track
 
-Language
+Python Programming
 
-Python
+My Projects
 
-File
- 
-Rachana 
+1. Student Marks Calculator
+
+- Developed using Python.
+- Calculates total marks and average marks.
+- Displays student grades.
+
+2. Weather App
+
+- A weather application project.
+- Helps users check weather information.
+
+Skills
+
+- Python
+- GitHub
+- Basic Programming
+
+My Goals
+
+- Improve my coding skills.
+- Learn new technologies.
+- Build more projects.
+- Improve my English communication.
+
+Certificates
+
+To be added.
+
+Field Observation
+
+To be added.
+
+LeetCode and Aptitude
+
+To be updated.
