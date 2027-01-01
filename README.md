@@ -15,7 +15,8 @@ My Projects
 
 - Developed using Python.
 - Calculates total marks and average marks.
-- Displays student grades.
+- Displays student grades
+[View Student Marks Calculator](https://github.com/rachanaselvaraj/Rachana-/tree/main)
 
 2. Weather App
 
