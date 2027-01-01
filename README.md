@@ -30,21 +30,34 @@ Skills
 - GitHub
 - Basic Programming
 
-My Goals
+My Certificates
 
-- Improve my coding skills.
-- Learn new technologies.
-- Build more projects.
-- Improve my English communication.
-
-Certificates
-
-To be added.
+- Python Essentials 1 – Cisco (Add certificate after completion)
 
 Field Observation
 
-To be added.
+- Practised Python programming.
+- Learned to create and manage GitHub files.
+- Worked on my programming projects.
 
-LeetCode and Aptitude
+LeetCode Progress
 
-To be updated.
+- Practising coding problems on LeetCode.
+- Problems solved: [24]
+
+Aptitude Log
+
+- Practising basic aptitude questions.
+- Improving logical thinking and problem-solving skills.
+
+My Learning Goals
+
+- Improve my English communication.
+- Learn Python programming.
+- Complete two projects.
+- Improve my coding skills.
+
+Project Screenshots
+
+- Student Marks Calculator – [Add screenshot]
+- Weather App – [Add screenshot]
