@@ -36,10 +36,9 @@ My Certificates
 - [Python Essentials 2 - Cisco](Python_Essentials_2_certificate_rachanaselvaraj12-gmail-com_819f55e8-0337-4573-ac68-8ce9a5a51e4b%20%281%29.pdf)
 
 Field Observation
-
-- Practised Python programming.
-- Learned to create and manage GitHub files.
-- Worked on my programming projects.
+- I visited CADD CAE Computer Centre.
+- I observed the computer courses they teach there.
+- Problem I identified: there are not enough computers for the students.
 
 LeetCode Progress
 
