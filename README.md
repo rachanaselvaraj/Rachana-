@@ -59,5 +59,7 @@ My Learning Goals
 
 Project Screenshots
 
-- Student Marks Calculator – [Add screenshot]
-- Weather App – [Add screenshot]
+- Student Marks Calculator – ### Student Marks Calculator
+![Student Marks Calculator](marks.jpg.jpg)
+- Weather App – ### Weather App
+![Weather App](weather.jpg.jpg)
