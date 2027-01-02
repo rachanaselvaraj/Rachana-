@@ -14,7 +14,7 @@ Features
 
 Technologies Used
 
-- Python
+- Python 
 
 Grade System
 
