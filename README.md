@@ -32,7 +32,7 @@ Skills
 
 My Certificates
 
-- Python Essentials 1 and 2 – Cisco - [Python Essentials 1 - Cisco](Python_Essentials_1_certificate_rachanaselvaraj12-gmail-com_a0ec4df4-ff60-416b-852b-c49f76719bb9.pdf)
+- Python Essentials 1  – Cisco - [Python Essentials 1 - Cisco](Python_Essentials_1_certificate_rachanaselvaraj12-gmail-com_a0ec4df4-ff60-416b-852b-c49f76719bb9.pdf)
 - [Python Essentials 2 - Cisco](Python_Essentials_2_certificate_rachanaselvaraj12-gmail-com_819f55e8-0337-4573-ac68-8ce9a5a51e4b%20%281%29.pdf)
 
 Field Observation
@@ -44,7 +44,7 @@ Field Observation
 LeetCode Progress
 
 - Practising coding problems on LeetCode.
-- Problems solved: [24]
+- Problems solved: 24
 
 Aptitude Log
 
