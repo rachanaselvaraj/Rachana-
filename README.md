@@ -60,6 +60,6 @@ My Learning Goals
 Project Screenshots
 
 - Student Marks Calculator – ### Student Marks Calculator
-![Student Marks Calculator](marks.jpg.jpg)
+![Student Marks Calculator Output](IMG_20270102_013601.jpg)
 - Weather App – ### Weather App
-![Weather App](weather.jpg.jpg)
+![Weather App Output](Screenshot_20270102_015047.jpg)
